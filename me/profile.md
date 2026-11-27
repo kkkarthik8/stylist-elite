@@ -64,13 +64,16 @@ Brand-specific sizing → `me/stores.md`.
 **Recurring occasions** (frequency): Video meetings (weekly+); in-person executive meetings, conferences & IT workshops at vendor offices (~quarterly); dining out / meeting friends (weekly); hiking & outdoor (frequent); weekend getaways (~10/yr)
 **Upcoming events** (date, dress code): None currently
 **Cultural / traditional wear needs:** —
-**Travel frequency & type:** Work trips for meetings/conferences ~quarterly; 2 full-week vacations/yr; ~10 weekend outdoor trips/yr → packable, versatile pieces matter
+**Travel frequency & type:** Work trips for meetings/conferences ~quarterly; 2 full-week vacations/yr; ~10 weekend outdoor trips/yr → packable, versatile pieces matter.
+  - Work destinations: San Francisco (cool, windy, layers), Chantilly VA (humid summers, cold winters), Las Vegas conferences (hot outside, cold A/C inside)
+  - Vacations: Hawaii, India, California, Washington, Utah, Arizona — avoids hot places in hot months
+  - Weekend trips: Tahoe, Napa, Carmel, SF, LA, Sierra (hiking/outdoor; mostly no snow)
 
 ## Climate & location
 - **City / region:** Brentwood, CA (East Bay / Contra Costa County)
 - **Country (for shopping):** United States
-- **Climate:** Hot, dry summers (often 90–100°F+); mild, cool winters (~35–60°F) with seasonal rain; cool evenings; SF/coast trips are cooler & windier (inferred from location — confirm)
-- **Seasons that matter:** —
+- **Climate:** Hot, dry summers (often 90–100°F+); mild, cool winters (~35–60°F) with seasonal rain; cool evenings; SF/coast trips are cooler & windier. **Runs warm** → prioritize breathable fibers (linen, cotton, tropical wool, fine merino), lighter layers, minimal heavy outerwear
+- **Seasons that matter:** Long warm season (Apr–Oct) is primary; mild winter needs light-to-mid layers, rain protection — no true cold-weather/snow kit needed
 
 ## Style & aesthetic
 - **Three words for my style:** —
@@ -91,7 +94,7 @@ Brand-specific sizing → `me/stores.md`.
 
 ## Shopping preferences
 - **Budget summary:** see `me/budget.yaml`
-- **Online vs in-store:** —
+- **Online vs in-store:** Online mostly → free returns/exchanges and reliable sizing data matter
 - **Open to resale / secondhand:** —
 - **Sustainability / ethics priorities:** —
 - **Brands I like:** —
