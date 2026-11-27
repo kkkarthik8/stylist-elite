@@ -5,7 +5,7 @@
 ## Score
 
 ```
-score = tier × unlock × versatility × urgency × budget_fit
+score = tier × unlock × versatility × urgency × budget_fit × size_stability
 ```
 
 | Factor | Values |
@@ -15,6 +15,18 @@ score = tier × unlock × versatility × urgency × budget_fit
 | **versatility** — seasons × occasions × formality range covered | narrow = 1 · moderate = 1.5 · broad = 2 |
 | **urgency** | upcoming event = 1.5 · season starting / no current option = 1.3 · replacing worn-out item = 1.2 · none = 1.0 · off-season = 0.8 |
 | **budget_fit** | within ceiling and remaining budget = 1.0 · within remaining but over ceiling = 0.5 · exceeds remaining budget = 0 (→ "save up" list) |
+
+## Size stability modifier
+
+When `me/measurements.md` shows the body is actively changing (weight/waist trending over recent months, or the profile notes a goal such as weight loss or muscle gain), multiply by:
+
+| Item fit-sensitivity | Examples | Modifier |
+|---|---|---|
+| **Size-agnostic** | shoes, watch, sunglasses/eyewear, bags, scarves, hats, jewelry (non-ring), belts (adjust a few inches) | × 1.2 |
+| **Size-flexible** | knitwear with stretch, relaxed overshirts, unstructured jackets with room, drawstring/side-adjuster/elastic-back trousers, outerwear sized for layering | × 1.0 |
+| **Fit-critical** | tailored suits/blazers, slim dress shirts, fitted trousers/jeans, anything needing significant tailoring | × 0.6 (and recommend a mid-price "bridge" option or waiting) |
+
+Lift the modifier once measurements are stable for ~2–3 months. Never recommend expensive tailoring on a fit-critical item while size is trending.
 
 ## Counting "outfits unlocked"
 

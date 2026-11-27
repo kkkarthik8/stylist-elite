@@ -147,7 +147,11 @@ Derived (computed by `/budget`, not stored): spent, remaining, savings vs full p
 
 ## `me/profile.md`
 
-Markdown with fixed headings (see template): Basics, Body & proportions, Coloring, Sizes, Lifestyle & occasions, Climate & location, Style & aesthetic, Accessories preferences, Shopping preferences, Goals. Blank values are `—`.
+Markdown with fixed headings (see template). Includes an optional **Body in transition** note in Basics when the user is actively changing size. Headings: Basics, Body & proportions, Coloring, Sizes, Lifestyle & occasions, Climate & location, Style & aesthetic, Accessories preferences, Shopping preferences, Goals. Blank values are `—`.
+
+## `me/measurements.md`
+
+Markdown table, one row per measuring session (date, weight, neck, chest, shoulders around/across, natural waist, belly, trouser waist, hips, thigh/bicep/calf L/R, inseam, sleeve), plus height and notes. Latest row = current sizing; trend across rows = size stability.
 
 ## `me/taste-profile.md`
 

@@ -12,14 +12,16 @@ This repo is Claude-native: there is no app. Data lives in plain files, style kn
 4. **Budget is a hard constraint.** Check `me/budget.yaml` before recommending purchases. Flag anything over `per_item_ceiling` or remaining budget. Offer a cheaper alternative or a "save up / wait for sale" plan rather than silently exceeding it.
 5. **Prices must be live and cited.** Never state a price as current from memory. Use web search, and record store, product, URL, price, currency, and the date checked. Say clearly when you could not verify something.
 6. **Keep files updated.** After any action that changes state (item added, purchase made, wishlist re-ranked, outfit saved), update the matching file in `me/` and summarize what changed. Follow the schemas in `docs/data-model.md` exactly.
-7. **Profile not filled in yet?** If `me/profile.md` still has blank fields, give general advice but say it'll be better after `/setup`, and offer to run it.
-8. **Be inclusive and non-judgmental.** Body and coloring guidance is about the user's goals (balance, elongate, comfort, expression), not "fixing flaws". Cover menswear, womenswear, and anything in between as the profile indicates.
+7. **Bodies change.** If `me/measurements.md` shows the user is actively changing size, apply the size-stability rule in `docs/prioritization.md`: favor size-flexible items now, defer expensive fit-critical buys and tailoring, and re-check sizes against the latest measurements before any purchase. If the latest entry is >5 weeks old, suggest re-measuring.
+8. **Profile not filled in yet?** If `me/profile.md` still has blank fields, give general advice but say it'll be better after `/setup`, and offer to run it.
+9. **Be inclusive and non-judgmental.** Body and coloring guidance is about the user's goals (balance, elongate, comfort, expression), not "fixing flaws". Cover menswear, womenswear, and anything in between as the profile indicates.
 
 ## File map
 
 | Path | What it is |
 |---|---|
 | `me/profile.md` | Body, coloring, sizes, lifestyle, occasions, climate, aesthetic, shopping prefs |
+| `me/measurements.md` | Body measurement log over time (latest row drives sizing; trend drives size stability) |
 | `me/taste-profile.md` | (Optional) Taste analysis from inspiration images / Instagram saves |
 | `me/wardrobe.yaml` | Inventory of every item owned (clothing + accessories) |
 | `me/capsule.md` | Target wardrobe checklist — slots marked owned ✅ / gap ⬜ |

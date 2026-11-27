@@ -7,20 +7,20 @@
 - **Name / nickname:** Karthik
 - **Dresses in:** Menswear
 - **Age range:** — <!-- optional; affects nothing unless you want it to -->
-- **Height:** —
-- **Weight / build:** — <!-- optional -->
-- **Frame:** — <!-- small | medium | large -->
+- **Height:** 172 cm (5'8")
+- **Weight / build:** 201.6 lb (2026-11-08) · **body in transition** — actively losing weight and building muscle; measurements updated monthly in `me/measurements.md`
+- **Frame:** Medium–large (inferred from 19" shoulder width)
 
 ## Body & proportions
-- **Shoulders vs hips:** — <!-- shoulders wider | about equal | hips wider -->
-- **Waist definition:** — <!-- defined | moderate | straight -->
-- **Torso vs legs:** — <!-- long torso | balanced | long legs -->
-- **Neck:** —
-- **Face shape:** —
-- **Body shape (shorthand):** —
-- **Fit notes:** — <!-- e.g. athletic thighs, broad chest, long arms -->
-- **Silhouette goals:** —
-- **Go-to silhouettes:** —
+- **Shoulders vs hips:** Shoulders broader (19" across; 47.5" around vs 44" hips)
+- **Waist definition:** Fuller midsection — belly (42.5") larger than chest (41.5")
+- **Torso vs legs:** Balanced (inferred from photo; inseam not measured)
+- **Neck:** 16.5"
+- **Face shape:** — (wears glasses; to assess from a front-facing photo)
+- **Body shape (shorthand):** Oval with broad shoulders (fuller midsection, strong shoulder line)
+- **Fit notes:** Full thighs (26.5–27.5") and seat → need athletic/relaxed-taper trousers, not slim/skinny; trousers sit low (41" at trouser waist vs 36" natural waist); shirts need room through the middle without excess at the chest
+- **Silhouette goals:** (1) Clean, unbroken vertical line through the middle; (2) keep structure at the shoulders (a strength); (3) comfortable room in seat/thigh with a tidy taper; (4) fit that adapts while the body changes
+- **Go-to silhouettes:** Tonal / column outfits (like the white linen + cream trouser look); open-collar shirts and V-necks; untucked shirts with a straight hem ending around mid-fly (or tucked into mid/high-rise trousers with a belt matching the trousers); unstructured blazer with natural shoulder worn open; straight or gently tapered trousers with athletic thigh, no/slight break; drapey-but-not-clingy fabrics (linen, crisp cotton, matte merino). Use with care: clingy knits at the middle, horizontal stripes across the midsection, cropped/boxy tops, skinny trousers
 - **Comfort must-haves / dislikes:** —
 
 ## Coloring
@@ -48,7 +48,7 @@
 | Shoes | — | |
 | Ring / wrist | — | |
 
-Key measurements (optional): chest/bust —, waist —, hips —, inseam —, shoulder —, sleeve —, neck —.
+Key measurements: see `me/measurements.md` (monthly log). Latest (2026-11-08): chest 41.5", natural waist 36", belly 42.5", trouser waist 41", hips 44", shoulder 19", neck 16.5", inseam —, sleeve —.
 
 Brand-specific sizing → `me/stores.md`.
 
@@ -103,5 +103,6 @@ Brand-specific sizing → `me/stores.md`.
 
 ## Goals
 - **What I want from this wardrobe:** —
+- **Body goals:** Losing weight and building muscle (as of 2026-11). Strategy: invest now in size-agnostic pieces (shoes, watch, eyewear, bag, belt), buy size-flexible clothing at mid-price as a bridge, defer premium tailored/fit-critical pieces until measurements stabilize; re-measure monthly
 - **Biggest current pain points:** —
 - **Timeline:** —
