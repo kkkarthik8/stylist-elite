@@ -1,11 +1,11 @@
 # Style profile
 
 > Filled in by `/setup`. Edit any time. Unknown values: `—`.
-> Last updated: —
+> Last updated: 2026-11-27
 
 ## Basics
-- **Name / nickname:** —
-- **Dresses in:** — <!-- menswear | womenswear | both / fluid -->
+- **Name / nickname:** Karthik
+- **Dresses in:** Menswear
 - **Age range:** — <!-- optional; affects nothing unless you want it to -->
 - **Height:** —
 - **Weight / build:** — <!-- optional -->
@@ -56,21 +56,20 @@ Brand-specific sizing → `me/stores.md`.
 **Typical week (approx. % of time):**
 | Setting | % | Dress code |
 |---|---|---|
-| Work | — | — |
-| Weekend / casual | — | — |
-| Active / gym | — | — |
-| Evenings out | — | — |
-| Home | — | — |
+| Work from home (incl. weekly Zoom/Teams video calls) | ~60 (inferred) | Smart casual on camera (waist-up matters) |
+| In-person work (exec meetings, conferences, vendor workshops) | ~5 (inferred; ~quarterly) | Business casual + blazer |
+| Weekend / casual (dining out, friends) | ~20 (inferred) | Casual → smart casual |
+| Outdoor / hiking / weekend getaways | ~15 (inferred) | Technical / outdoor casual |
 
-**Recurring occasions** (frequency): —
-**Upcoming events** (date, dress code): —
+**Recurring occasions** (frequency): Video meetings (weekly+); in-person executive meetings, conferences & IT workshops at vendor offices (~quarterly); dining out / meeting friends (weekly); hiking & outdoor (frequent); weekend getaways (~10/yr)
+**Upcoming events** (date, dress code): None currently
 **Cultural / traditional wear needs:** —
-**Travel frequency & type:** —
+**Travel frequency & type:** Work trips for meetings/conferences ~quarterly; 2 full-week vacations/yr; ~10 weekend outdoor trips/yr → packable, versatile pieces matter
 
 ## Climate & location
-- **City / region:** —
-- **Country (for shopping):** —
-- **Climate:** — <!-- e.g. hot-humid summers, mild winters -->
+- **City / region:** Brentwood, CA (East Bay / Contra Costa County)
+- **Country (for shopping):** United States
+- **Climate:** Hot, dry summers (often 90–100°F+); mild, cool winters (~35–60°F) with seasonal rain; cool evenings; SF/coast trips are cooler & windier (inferred from location — confirm)
 - **Seasons that matter:** —
 
 ## Style & aesthetic
