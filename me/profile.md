@@ -16,7 +16,7 @@
 - **Waist definition:** Fuller midsection — belly (42.5") larger than chest (41.5")
 - **Torso vs legs:** Balanced (inferred from photo; inseam not measured)
 - **Neck:** 16.5"
-- **Face shape:** — (wears glasses; to assess from a front-facing photo)
+- **Face shape:** Round-oval (inferred from front photo: soft jawline, fuller cheeks, width close to length) · wears glasses
 - **Body shape (shorthand):** Oval with broad shoulders (fuller midsection, strong shoulder line)
 - **Fit notes:** Full thighs (26.5–27.5") and seat → need athletic/relaxed-taper trousers, not slim/skinny; trousers sit low (41" at trouser waist vs 36" natural waist); shirts need room through the middle without excess at the chest
 - **Silhouette goals:** (1) Clean, unbroken vertical line through the middle; (2) keep structure at the shoulders (a strength); (3) comfortable room in seat/thigh with a tidy taper; (4) fit that adapts while the body changes
@@ -24,16 +24,22 @@
 - **Comfort must-haves / dislikes:** —
 
 ## Coloring
-- **Skin tone (depth):** — <!-- light | light-medium | medium | medium-deep | deep -->
-- **Undertone:** — <!-- warm | cool | neutral | olive -->
-- **Hair color:** —
-- **Eye color:** —
-- **Contrast level:** — <!-- low | medium | high -->
-- **Color season (working hypothesis):** —
-- **White or cream:** —
-- **Best metal:** —
+- **Skin tone (depth):** Medium-deep
+- **Undertone:** Warm / warm-olive (inferred: golden-olive cast in indoor and daylight photos; veins inconclusive; already wears gold chain + gold-tone watch)
+- **Hair color:** Black (some grey in the beard at the chin)
+- **Eye color:** Dark brown
+- **Contrast level:** Medium (dark hair/eyes vs medium-deep skin)
+- **Color season (working hypothesis):** **Deep Autumn** (warm-neutral, deep, rich). Runner-up: Deep Winter if cool tones turn out to flatter more. Evidence: warm-olive undertone, deep features, medium contrast; sage green tee and gold jewelry look harmonious
+- **White or cream:** Default to soft white / ecru / cream near the face; crisp white works in casual summer looks and for contrast with a jacket (to confirm with the mirror test)
+- **Best metal:** Yellow gold / brass / bronze (inferred; already wears gold)
 - **Colors I get complimented in:** —
 - **Colors I avoid / dislike:** —
+- **Working palette (Deep Autumn, menswear):**
+  - Base neutrals: deep warm navy, espresso/chocolate brown, olive, charcoal-brown; mid neutrals: camel, stone/khaki, taupe
+  - Light neutral: ecru / cream / soft white
+  - Accents: forest & bottle green, sage, deep teal, rust/terracotta, burgundy/oxblood, mustard/ochre, mid "chambray" blue
+  - Leathers: dark brown, cognac/tan; black only for formal/evening
+  - Near the face, use with care: icy pastels (baby pink, powder blue, lavender), icy grey, neon, stark black + white (prefer charcoal or espresso to pure black up top)
 
 ## Sizes
 | Category | Size | Notes |
