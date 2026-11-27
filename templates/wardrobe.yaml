@@ -1,0 +1,29 @@
+# Wardrobe inventory — see docs/data-model.md for the full schema.
+# Add items with /add-item (text or photo). One entry per item.
+#
+# Example (delete or keep as reference):
+#  - id: knt-001
+#    name: Navy merino crewneck
+#    category: knitwear
+#    subcategory: crewneck sweater
+#    colors: [navy]
+#    pattern: solid
+#    material: 100% extra-fine merino
+#    brand: ExampleBrand
+#    size: M
+#    fit: regular
+#    seasons: [fall, winter, spring]
+#    formality: [2, 3, 4]
+#    occasions: [office, casual, date]
+#    quality: 4
+#    condition: good
+#    status: active
+#    capsule_slot: knit-crewneck-dark
+#    acquired: 2025-10
+#    price: 120
+#    wears: 0
+#    last_worn: null
+#    photo: me/photos/knt-001.jpg
+#    notes: ""
+
+items: []

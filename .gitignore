@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Personal data — UNCOMMENT if your copy of this repo is public
+# me/

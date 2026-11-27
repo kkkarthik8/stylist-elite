@@ -1,0 +1,19 @@
+# Budget — maintained by /budget. Schema: docs/data-model.md
+currency: null          # e.g. USD, EUR, GBP, INR
+period:
+  start: null           # YYYY-MM-DD
+  end: null
+total_budget: null      # total for the period
+per_item_ceiling: null  # never exceed without explicit approval
+deal_reserve: null      # optional: held back for great sales
+allocations: {}         # optional soft limits, e.g. { footwear: 400, outerwear: 500 }
+
+purchases: []
+#  - date: 2026-11-27
+#    description: Stone trench coat
+#    wishlist_id: w-001
+#    item_id: out-003
+#    store: ExampleStore
+#    price: 289
+#    full_price: 360
+#    notes: ""

@@ -1,0 +1,24 @@
+# Ranked buy list — maintained by /what-to-buy and /find-deals.
+# Schema: docs/data-model.md · Scoring: docs/prioritization.md
+#
+# Example:
+#  - id: w-001
+#    slot: outer-trench-neutral
+#    name: Stone single-breasted trench coat
+#    category: outerwear
+#    tier: core
+#    specs: "Cotton gabardine, knee length, fits over a knit"
+#    colors: [stone, khaki]
+#    outfits_unlocked: 14
+#    score: 7.6
+#    rank: 1
+#    urgency: season
+#    needed_by: 2026-03
+#    target_price: 250
+#    max_price: 400
+#    status: researching
+#    candidates: []
+#    notes: ""
+
+last_ranked: null
+items: []
