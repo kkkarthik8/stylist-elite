@@ -25,11 +25,11 @@
 
 ## Coloring
 - **Skin tone (depth):** Medium-deep
-- **Undertone:** Warm / warm-olive (inferred: golden-olive cast in indoor and daylight photos; veins inconclusive; already wears gold chain + gold-tone watch)
+- **Undertone:** Warm / warm-olive (veins look green — user-confirmed; golden-olive cast in photos; already wears gold chain + gold-tone watch)
 - **Hair color:** Black (some grey in the beard at the chin)
 - **Eye color:** Dark brown
 - **Contrast level:** Medium (dark hair/eyes vs medium-deep skin)
-- **Color season (working hypothesis):** **Deep Autumn** (warm-neutral, deep, rich). Runner-up: Deep Winter if cool tones turn out to flatter more. Evidence: warm-olive undertone, deep features, medium contrast; sage green tee and gold jewelry look harmonious
+- **Color season (working hypothesis):** **Deep Autumn** (warm-neutral, deep, rich). Runner-up: Deep Winter (less likely after green-vein confirmation). Evidence: green veins, warm-olive undertone, deep features, medium contrast; sage green tee and gold jewelry look harmonious
 - **White or cream:** Default to soft white / ecru / cream near the face; crisp white works in casual summer looks and for contrast with a jacket (to confirm with the mirror test)
 - **Best metal:** Yellow gold / brass / bronze (inferred; already wears gold)
 - **Colors I get complimented in:** —
