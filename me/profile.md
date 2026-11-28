@@ -84,12 +84,12 @@ Brand-specific sizing → `me/stores.md`.
 - **Seasons that matter:** Long warm season (Apr–Oct) is primary; mild winter needs light-to-mid layers, rain protection — no true cold-weather/snow kit needed
 
 ## Style & aesthetic
-- **Three words for my style:** —
+- **Three words for my style:** Relaxed-elegant
 - **Style icons / references:** —
-- **Love:** —
+- **Love:** Casual long-sleeve shirts (mostly plain; also checked shirts and denim/chambray shirts), some short-sleeve shirts, jeans, linen trousers, polos (on hold until weight goal — fit-sensitive), trousers for business meetings
 - **Dislike / never:** —
 - **Logos & branding:** — <!-- none | subtle | fine -->
-- **Pattern comfort:** — <!-- solids only | subtle | bold -->
+- **Pattern comfort:** Mostly solids; likes checks/plaids in shirts
 - **Taste profile from inspiration:** see `me/taste-profile.md` (optional)
 
 ## Accessories preferences
