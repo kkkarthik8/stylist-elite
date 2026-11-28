@@ -1,12 +1,18 @@
 # Budget — maintained by /budget. Schema: docs/data-model.md
-currency: null          # e.g. USD, EUR, GBP, INR
+currency: USD
 period:
-  start: null           # YYYY-MM-DD
-  end: null
-total_budget: null      # total for the period
-per_item_ceiling: null  # never exceed without explicit approval
+  start: 2026-11-28
+  end: 2027-11-27
+total_budget: 2000      # total for the period
+per_item_ceiling: 300   # never exceed without explicit approval
 deal_reserve: null      # optional: held back for great sales
 allocations: {}         # optional soft limits, e.g. { footwear: 400, outerwear: 500 }
+item_ceilings:          # optional per-category max price per item (overrides per_item_ceiling downward)
+  tops: 100
+  bottoms: 100
+  outerwear: 300
+  footwear: 300
+  watches: null         # luxury/pre-owned watches: discuss case by case, outside normal ceiling
 
 purchases: []
 #  - date: 2026-11-27

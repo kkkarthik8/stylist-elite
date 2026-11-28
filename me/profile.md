@@ -101,13 +101,13 @@ Brand-specific sizing → `me/stores.md`.
 - **Ties / neckwear:** Not interested in ties for now (pocket squares OK — wore a white one with the navy suit)
 
 ## Shopping preferences
-- **Budget summary:** see `me/budget.yaml`
+- **Budget summary:** $2,000 for 2026-11-28 → 2027-11-27; up to $300 for jackets/shoes; $30–100 for shirts and trousers (details in `me/budget.yaml`)
 - **Online vs in-store:** Online mostly → free returns/exchanges and reliable sizing data matter
-- **Open to resale / secondhand:** —
-- **Sustainability / ethics priorities:** —
-- **Brands I like:** —
+- **Open to resale / secondhand:** New only — except pre-owned luxury watches, and vintage jackets if they're the right piece
+- **Sustainability / ethics priorities:** None specific
+- **Brands I like:** J.Crew — best luck so far for quality and fit; no other strong preferences
 - **Brands to avoid:** —
-- **Willing to tailor:** —
+- **Willing to tailor:** Maybe — light alterations (hemming, sleeves) are reasonable; defer bigger tailoring until weight stabilizes
 
 ## Goals
 - **What I want from this wardrobe:** —

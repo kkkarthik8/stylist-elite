@@ -6,7 +6,7 @@
 ## Vetted stores
 | Store | Type | Price tier | Best for | Returns | Notes |
 |---|---|---|---|---|---|
-| — | brand / retailer / outlet / resale / tailor | $ – $$$$ | | | |
+| J.Crew | Brand (DTC + J.Crew Factory outlet) | $$ | Shirts, chinos, knitwear — best quality/fit so far | Check current policy | Frequent sitewide promos; compare mainline vs Factory specs |
 
 ## Brand sizing notes
 | Brand | Category | My size | Fit notes |

@@ -128,8 +128,11 @@ period:
 total_budget: 2000         # for the period
 per_item_ceiling: 400      # never exceed without explicit approval
 deal_reserve: 200          # optional: held back for great sales
-allocations:               # optional soft limits per category
+allocations:               # optional soft limits per category (total spend)
   footwear: 400
+item_ceilings:             # optional max price PER ITEM by category (≤ per_item_ceiling)
+  tops: 100
+  footwear: 300
 purchases:
   - date: 2026-11-27
     description: Stone trench coat

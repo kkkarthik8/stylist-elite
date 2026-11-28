@@ -7,6 +7,7 @@ total_budget: null      # total for the period
 per_item_ceiling: null  # never exceed without explicit approval
 deal_reserve: null      # optional: held back for great sales
 allocations: {}         # optional soft limits, e.g. { footwear: 400, outerwear: 500 }
+item_ceilings: {}       # optional per-category max price per item, e.g. { tops: 100, footwear: 300 }
 
 purchases: []
 #  - date: 2026-11-27
