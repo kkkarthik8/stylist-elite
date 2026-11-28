@@ -1,7 +1,7 @@
 # Style profile
 
 > Filled in by `/setup`. Edit any time. Unknown values: `—`.
-> Last updated: 2026-11-27
+> Last updated: 2026-11-28 (setup complete)
 
 ## Basics
 - **Name / nickname:** Karthik
@@ -110,7 +110,7 @@ Brand-specific sizing → `me/stores.md`.
 - **Willing to tailor:** Maybe — light alterations (hemming, sleeves) are reasonable; defer bigger tailoring until weight stabilizes
 
 ## Goals
-- **What I want from this wardrobe:** —
-- **Body goals:** Losing weight and building muscle (as of 2026-11). Strategy: invest now in size-agnostic pieces (shoes, watch, eyewear, bag, belt), buy size-flexible clothing at mid-price as a bridge, defer premium tailored/fit-critical pieces until measurements stabilize; re-measure monthly
-- **Biggest current pain points:** —
-- **Timeline:** —
+- **What I want from this wardrobe:** Stop buying things that don't work. A high-quality, timeless wardrobe that lasts, combines into many outfits, fits my body well, and makes me look great on every occasion
+- **Body goals:** Losing weight and building muscle (as of 2026-11; target 180 lb by 2027-03-31). Strategy: invest now in size-agnostic pieces (shoes, watch, eyewear, bag, belt), buy size-flexible clothing at mid-price as a bridge, defer premium tailored/fit-critical pieces until measurements stabilize; re-measure monthly
+- **Biggest current pain points:** Nothing fits well; even pieces that fit rarely make a great outfit together; some items feel low quality; messy closet full of items that no longer work — many slim fits that don't fit anymore and look dated
+- **Timeline:** Working out since 2026-10-01 (measurements dropping). Goal: 180 lb by end of March 2027 (from 201.6 lb). Plan: bridge purchases now; fitted/premium clothing once weight holds ~2–3 months (≈ mid-2027)

@@ -10,5 +10,5 @@
 Height: 172 cm (5'8").
 
 ## Notes
-- Goal: lose weight and build muscle; re-measure monthly (scheduled check-in on the 8th of each month, 10:17 AM PT).
+- Goal: lose weight and build muscle — working out since 2026-10-01; target 180 lb by 2027-03-31; re-measure monthly (scheduled check-in on the 8th of each month, 10:17 AM PT).
 - While measurements are trending, favor size-flexible pieces and defer expensive tailoring (see profile → Goals).
