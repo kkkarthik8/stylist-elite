@@ -88,7 +88,7 @@ Brand-specific sizing → `me/stores.md`.
 - **Style icons / references:** —
 - **Love:** Casual long-sleeve shirts (mostly plain; also checked shirts and denim/chambray shirts), some short-sleeve shirts, jeans, linen trousers, polos (on hold until weight goal — fit-sensitive), trousers for business meetings
 - **Dislike / never:** —
-- **Logos & branding:** — <!-- none | subtle | fine -->
+- **Logos & branding:** None — no visible brands or logos
 - **Pattern comfort:** Mostly solids; likes checks/plaids in shirts
 - **Taste profile from inspiration:** see `me/taste-profile.md` (optional)
 
