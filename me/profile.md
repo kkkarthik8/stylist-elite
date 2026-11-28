@@ -20,8 +20,8 @@
 - **Body shape (shorthand):** Oval with broad shoulders (fuller midsection, strong shoulder line)
 - **Fit notes:** Full thighs (26.5–27.5") and seat → need athletic/relaxed-taper trousers, not slim/skinny; trousers sit low (41" at trouser waist vs 36" natural waist); shirts need room through the middle without excess at the chest
 - **Silhouette goals:** (1) Clean, unbroken vertical line through the middle; (2) keep structure at the shoulders (a strength); (3) comfortable room in seat/thigh with a tidy taper; (4) fit that adapts while the body changes
-- **Go-to silhouettes:** Tonal / column outfits (like the white linen + cream trouser look); open-collar shirts and V-necks; untucked shirts with a straight hem ending around mid-fly (or tucked into mid/high-rise trousers with a belt matching the trousers); unstructured blazer with natural shoulder worn open; straight or gently tapered trousers with athletic thigh, no/slight break; drapey-but-not-clingy fabrics (linen, crisp cotton, matte merino). Use with care: clingy knits at the middle, horizontal stripes across the midsection, cropped/boxy tops, skinny trousers
-- **Comfort must-haves / dislikes:** —
+- **Go-to silhouettes:** Tonal / column outfits (like the white linen + cream trouser look); open-collar shirts and V-necks; untucked shirts with a straight hem ending around mid-fly (or tucked into mid/high-rise trousers with a belt matching the trousers); unstructured blazer with natural shoulder worn open; straight or gently tapered trousers with athletic thigh, no/slight break; drapey-but-not-clingy fabrics (linen, crisp cotton, matte merino). Use with care: clingy knits at the middle, horizontal stripes across the midsection, cropped/boxy tops, skinny trousers, **boxy/oversized jackets** (user-tested 2026-11: a boxy hip-length shirt jacket read bulky and shortening — prefer relaxed-but-shaped cuts that end at or just above the hip bone, worn open), jeans that stack or flare at the hem
+- **Comfort must-haves / dislikes:** Dislikes looking bulky or short; current 36 jeans don't feel well-fitted
 
 ## Coloring
 - **Skin tone (depth):** Medium-deep
