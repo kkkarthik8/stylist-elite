@@ -97,8 +97,8 @@ Brand-specific sizing → `me/stores.md`.
 - **Jewelry:** Thin gold chain worn daily; open to alternatives later. No rings or bracelets currently
 - **Bags:** Prefers not to carry bags; backpack for business meetings only. Low priority (later: one sleek, logo-free backpack in a base neutral)
 - **Eyewear:** Prescription glasses — black rectangular acetate frames (shape suits round-oval face). Prescription sunglasses — brown/gradient lenses with a squared aviator-style frame (works well with warm coloring). Future frames: rectangular/soft-square in tortoise, havana or dark brown to warm the face
-- **Hats / scarves:** —
-- **Ties / neckwear:** —
+- **Hats / scarves:** Dark grey cap for hiking
+- **Ties / neckwear:** Not interested in ties for now (pocket squares OK — wore a white one with the navy suit)
 
 ## Shopping preferences
 - **Budget summary:** see `me/budget.yaml`
