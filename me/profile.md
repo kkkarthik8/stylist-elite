@@ -32,7 +32,7 @@
 - **Color season (working hypothesis):** **Deep Autumn** (warm-neutral, deep, rich). Runner-up: Deep Winter (less likely after green-vein confirmation). Evidence: green veins, warm-olive undertone, deep features, medium contrast; sage green tee and gold jewelry look harmonious
 - **White or cream:** Default to soft white / ecru / cream near the face; crisp white works in casual summer looks and for contrast with a jacket (to confirm with the mirror test)
 - **Best metal:** Yellow gold / brass / bronze (inferred; already wears gold)
-- **Colors I get complimented in:** —
+- **Colors I get complimented in:** Not sure yet — validate the palette with real items (cream vs white; sage/teal/rust vs pastels)
 - **Colors I avoid / dislike:** —
 - **Working palette (Deep Autumn, menswear):**
   - Base neutrals: deep warm navy, espresso/chocolate brown, olive, charcoal-brown; mid neutrals: camel, stone/khaki, taupe
@@ -44,15 +44,17 @@
 ## Sizes
 | Category | Size | Notes |
 |---|---|---|
-| Tops / shirts | — | |
-| Knitwear | — | |
-| Trousers (waist × inseam) | — | |
-| Jeans | — | |
-| Dresses / skirts | — | |
-| Blazer / suit jacket | — | |
-| Coat | — | |
-| Shoes | — | |
+| T-shirts / casual shirts | L, regular fit | |
+| Knitwear | L (inferred) | Choose regular/relaxed body; avoid clingy at the middle |
+| Dress shirts | Currently 16 / 32–33 regular (Tommy Hilfiger) — **recommend trying 16.5–17 neck, 33 sleeve, classic/regular fit** | 16 is snug: measured neck is 16.5" (shirt neck usually = neck + ~0.5"), and the waist feels tight → needs a fuller-cut body |
+| Trousers (waist × inseam) | 35–36 × 30, regular fit | Tape at trouser line is 41" → tagged size suggests trousers sit low/below the belly; check rise and comfort (see note) |
+| Jeans | 35–36 × 30 (assumed same) | Need room in thigh (26.5–27.5") |
+| Blazer / sport coat | 42S | Michael Kors classic-fit navy houndstooth sport coat fits; check buttoning over the midsection |
+| Coat | 42S–44S (inferred) | Size to layer over a knit or blazer |
+| Shoes | US 10–10.5, **wide (3E/2E)** | On Cloud 6 → 10.5; Florsheim → 10.5 3E. Feet: L 27.0 × 12.2 cm, R 26.2 × 12.9 cm (with socks). Fit length to the left foot, width to the right. Second toe longest → roomy round/almond toe box; avoid narrow pointed lasts |
 | Ring / wrist | — | |
+
+**Fit note (trousers):** a 35–36 tagged waist vs a 41" tape measure at the trouser line suggests trousers are worn low under the belly. A mid/high rise with a little stretch or an adjustable waistband may be more comfortable and give a cleaner line — test before investing (body in transition).
 
 Key measurements: see `me/measurements.md` (monthly log). Latest (2026-11-08): chest 41.5", natural waist 36", belly 42.5", trouser waist 41", hips 44", shoulder 19", neck 16.5", inseam —, sleeve —.
 
