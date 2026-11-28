@@ -25,13 +25,13 @@
 
 ## Coloring
 - **Skin tone (depth):** Medium-deep
-- **Undertone:** Warm / warm-olive (veins look green — user-confirmed; golden-olive cast in photos; already wears gold chain + gold-tone watch)
+- **Undertone:** Warm / warm-olive (veins look green — user-confirmed; golden-olive cast in photos; wears a gold chain daily)
 - **Hair color:** Black (some grey in the beard at the chin)
 - **Eye color:** Dark brown
 - **Contrast level:** Medium (dark hair/eyes vs medium-deep skin)
 - **Color season (working hypothesis):** **Deep Autumn** (warm-neutral, deep, rich). Runner-up: Deep Winter (less likely after green-vein confirmation). Evidence: green veins, warm-olive undertone, deep features, medium contrast; sage green tee and gold jewelry look harmonious
 - **White or cream:** Default to soft white / ecru / cream near the face; crisp white works in casual summer looks and for contrast with a jacket (to confirm with the mirror test)
-- **Best metal:** Yellow gold / brass / bronze (inferred; already wears gold)
+- **Best metal:** Yellow gold / brass / bronze for jewelry (inferred; wears a gold chain daily). Steel is fine on the watch — a tool watch reads as neutral; keep the mix deliberate
 - **Colors I get complimented in:** Not sure yet — validate the palette with real items (cream vs white; sage/teal/rust vs pastels)
 - **Colors I avoid / dislike:** —
 - **Working palette (Deep Autumn, menswear):**
@@ -71,7 +71,7 @@ Brand-specific sizing → `me/stores.md`.
 
 **Recurring occasions** (frequency): Video meetings (weekly+); in-person executive meetings, conferences & IT workshops at vendor offices (~quarterly); dining out / meeting friends (weekly); hiking & outdoor (frequent); weekend getaways (~10/yr)
 **Upcoming events** (date, dress code): None currently
-**Cultural / traditional wear needs:** —
+**Cultural / traditional wear needs:** Kurtas for Indian festivals and family events (e.g. light aqua silk kurta with gold-embroidered collar/placket). Evening events/parties: navy suit + open-collar dark shirt + white pocket square + dark brown loafers
 **Travel frequency & type:** Work trips for meetings/conferences ~quarterly; 2 full-week vacations/yr; ~10 weekend outdoor trips/yr → packable, versatile pieces matter.
   - Work destinations: San Francisco (cool, windy, layers), Chantilly VA (humid summers, cold winters), Las Vegas conferences (hot outside, cold A/C inside)
   - Vacations: Hawaii, India, California, Washington, Utah, Arizona — avoids hot places in hot months
@@ -93,10 +93,10 @@ Brand-specific sizing → `me/stores.md`.
 - **Taste profile from inspiration:** see `me/taste-profile.md` (optional)
 
 ## Accessories preferences
-- **Watch:** —
-- **Jewelry:** —
-- **Bags:** —
-- **Eyewear:** — <!-- prescription? sunglasses style -->
+- **Watch:** Seiko SKX007K diver (steel, black dial) on a tan leather strap — the one watch; expand via straps (dark brown leather for smart, NATO/rubber for hiking/travel, steel bracelet) before buying another
+- **Jewelry:** Thin gold chain worn daily; open to alternatives later. No rings or bracelets currently
+- **Bags:** Prefers not to carry bags; backpack for business meetings only. Low priority (later: one sleek, logo-free backpack in a base neutral)
+- **Eyewear:** Prescription glasses — black rectangular acetate frames (shape suits round-oval face). Prescription sunglasses — brown/gradient lenses with a squared aviator-style frame (works well with warm coloring). Future frames: rectangular/soft-square in tortoise, havana or dark brown to warm the face
 - **Hats / scarves:** —
 - **Ties / neckwear:** —
 
