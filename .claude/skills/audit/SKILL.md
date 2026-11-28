@@ -24,5 +24,5 @@ Arguments: $ARGUMENTS — optional scope (default: whole wardrobe, starting with
 
 ## Rules
 
-- Recommend, never decide. Be honest but kind.
+- Recommend, never decide — but give unhedged verdicts per the Feedback standard in `CLAUDE.md`. Sunk cost, price and brand don't change a verdict.
 - Favor tailoring/repair of high-quality items over replacement (cost-per-wear + sustainability).

@@ -31,6 +31,7 @@ There's no app to install. Your data is plain YAML/Markdown, the style knowledge
 | `/add-item` | Add items to your wardrobe (text or photo) |
 | `/capsule` | Build or refresh your target wardrobe checklist |
 | `/outfit` | Outfits for an occasion, or "what goes with X?" |
+| `/critique` | Brutally honest stylist review of an outfit or item photo |
 | `/what-to-buy` | Rank what to buy next |
 | `/find-deals` | Find where to buy an item, best prices and sales |
 | `/budget` | Budget status, log purchases, affordability checks |

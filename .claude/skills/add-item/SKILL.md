@@ -20,7 +20,7 @@ Arguments: $ARGUMENTS
 6. **Photos.** If a photo was provided as a file, save/rename it to `me/photos/<id>.<ext>` and set `photo`. If it was only attached in chat, note that the user can drop it into `me/photos/` with that name.
 7. Append to `me/wardrobe.yaml` (keep valid YAML; `items: []` → `items:` with list).
 8. If this was a new purchase and it's not in `me/budget.yaml` purchases, ask whether to log it (→ `/budget` steps).
-9. Confirm with a compact table: id, name, category, colors, formality, quality, slot. Mention any honest observations (e.g. "this overlaps with btm-002; consider whether you need both").
+9. Confirm with a compact table: id, name, category, colors, formality, quality, slot. Give a blunt one-line assessment per the Feedback standard in `CLAUDE.md` (fit/quality/palette issues, overlaps like "duplicates btm-002", or "doesn't earn a place — return it").
 
 ## Batch mode
 

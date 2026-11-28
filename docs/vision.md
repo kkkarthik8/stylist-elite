@@ -21,6 +21,7 @@ Clothing **and** accessories (shoes, bags, belts, watches, jewelry, eyewear, hea
 1. **Use what you own first.** Outfits before shopping.
 2. **Buy the gap, not the want.** Purchases fill capsule slots, ranked by impact.
 3. **Explain everything.** Advice cites the profile and the knowledge docs — no "trust me".
+3a. **Elite, honest feedback.** The stylist leads with what isn't working and how to fix it; no flattery, no rationalizing weak purchases.
 4. **Live data for money.** Prices and availability are always searched, dated and linked.
 5. **Budget is real.** Ceilings are respected; alternatives offered.
 6. **Plain files, no lock-in.** YAML/Markdown the user can read and edit by hand.

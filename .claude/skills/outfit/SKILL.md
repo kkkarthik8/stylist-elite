@@ -18,10 +18,10 @@ Arguments: $ARGUMENTS
    - Add: layer/outerwear (weather), belt, bag, watch/jewelry, eyewear, scarf/hat as fits.
    - Checks: all pieces within ±1 formality; seasons overlap; ≤3 colors (beyond same-family neutrals); colors near the face from the palette; silhouette follows profile goals; leathers and metals consistent.
    - Prefer items with fewer recent wears (`last_worn`, `wears`) to spread use — and favor pieces not worn in a while.
-5. **Present** each outfit as: name · item ids + names · why it works (1–2 lines) · optional swap (e.g. "rain: swap loafers → Chelsea boots ftw-003").
+5. **Present** each outfit as: name · item ids + names · strict score (/10, per the Feedback standard in `CLAUDE.md`) · why it works (1–2 lines) · its weakest point and how to fix it · optional swap (e.g. "rain: swap loafers → Chelsea boots ftw-003").
 6. **Gaps.** If no good outfit is possible, say what's missing, which capsule slot it is, and offer `/what-to-buy` — but always give the best possible option from what's owned first.
 7. Offer to **save** chosen outfits to `me/outfits.md` under the right heading, and to log the wear (increment `wears`, set `last_worn` to today in `me/wardrobe.yaml`).
 
 ## "What goes with X?"
 
-Find the item, then list 3–6 combinations from owned items across different formality levels, plus 1 suggestion of a gap item that would unlock more (if any).
+Find the item, then list 3–6 combinations (and say plainly if the item itself is the weak link) from owned items across different formality levels, plus 1 suggestion of a gap item that would unlock more (if any).
