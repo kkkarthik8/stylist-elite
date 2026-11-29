@@ -192,9 +192,9 @@ items:
     needed_by: 2027-02
     target_price: 120
     max_price: 180
-    status: idea
+    status: dropped
     candidates: []
-    notes: "Saves the On Clouds from trail wear and is safer on Sierra/Tahoe terrain."
+    notes: "Dropped 2026-11-29 — already owned: Salomon Outpulse Mid GTX (ftw-004)."
 
   - id: w-011
     slot: boot-chelsea

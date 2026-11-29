@@ -28,10 +28,10 @@ Target: 180 lb by end of March 2027. Each slot is tagged:
 ## Summary
 | Tier | Slots | Filled | Interim / fix needed | Gaps |
 |---|---|---|---|---|
-| core | 24 | 11 | 3 | 10 |
+| core | 24 | 12 | 3 | 9 |
 | secondary | 21 | 3 | 3 | 15 |
 | nice | 12 | 0 | 0 | 12 |
-| **total** | **57** | **14** | **6** | **37** |
+| **total** | **57** | **15** | **6** | **36** |
 
 Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if an interim stand-in exists)
 
@@ -91,7 +91,7 @@ Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if 
 - [x] `loafer-dark` (core) 🟢 — Dark brown/oxblood leather loafer, rounded toe, wide → ftw-003 (burgundy)
 - [ ] `loafer-suede` (secondary) 🟢 — Tobacco/snuff suede loafer or chukka — warm-weather smart-casual → GAP
 - [ ] `boot-chelsea` (secondary) 🟢 — Dark brown suede/leather Chelsea or chukka boot, rubber sole, wide fit → GAP
-- [ ] `shoe-hiking` (core) 🟢 — Light hiker / trail shoe in earth tones, wide toe box → GAP
+- [x] `shoe-hiking` (core) 🟢 — Light hiker / trail shoe in earth tones, wide toe box → ftw-004 (Salomon Outpulse Mid GTX)
 - [ ] `sandal-leather` (nice) 🟢 — Leather sandal in dark brown — Hawaii, India, summer → GAP
 - [ ] `shoe-formal-black` (nice) 🟢 — Black leather loafer or plain oxford for black-tie/evening → GAP
 

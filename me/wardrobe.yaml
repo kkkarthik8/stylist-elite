@@ -261,6 +261,20 @@ items:
     capsule_slot: loafer-dark
     notes: "Fits well. Burgundy — the loafers in the evening photos. Works with navy, olive, tobacco, stone, denim. (Black loafers from the Napa photo are no longer owned.)"
 
+  - id: ftw-004
+    name: Salomon Outpulse Mid GTX
+    category: footwear
+    subcategory: mid hiking boot (Gore-Tex)
+    colors: [wrought iron grey-green, black, orange accent]
+    brand: Salomon
+    size: "10.5"
+    seasons: [all]
+    formality: [1]
+    occasions: [hiking, outdoor, rain]
+    status: active
+    capsule_slot: shoe-hiking
+    notes: "Bought from REI (order date/price to confirm for budget). Trail-only — visible branding and technical look; don't wear in town. GTX is waterproof but warm. Salomon lasts can run narrow — check toe room for wide feet / long second toe on longer hikes."
+
   # ---------- Belts ----------
   - id: blt-001
     name: Burgundy leather belt
