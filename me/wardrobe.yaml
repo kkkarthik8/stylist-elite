@@ -114,10 +114,10 @@ items:
 
   # ---------- Tops ----------
   - id: top-001
-    name: Denim shirt (1)
+    name: Dark rinse denim utility shirt
     category: tops
-    subcategory: denim shirt
-    colors: [denim blue]
+    subcategory: denim shirt (two patch pockets)
+    colors: [indigo]
     pattern: solid
     material: cotton denim
     brand: Banana Republic
@@ -125,14 +125,14 @@ items:
     formality: [2, 3]
     occasions: [weekend, dinner, video-calls]
     status: active
-    capsule_slot: shirt-denim
-    notes: "Too long to wear untucked — have the hem shortened to ~mid-fly (cheap, easy alteration). Confirm wash."
+    capsule_slot: shirt-denim-dark
+    notes: "Banana Republic Factory. Dark rinse — dressiest denim shirt; best with stone/olive/ecru chinos or linen, not with dark jeans (same-wash denim-on-denim). Too long untucked — shorten hem to ~mid-fly."
 
   - id: top-002
-    name: Denim shirt (2)
+    name: Mid-wash denim utility shirt
     category: tops
-    subcategory: denim shirt
-    colors: [denim blue]
+    subcategory: denim shirt (two patch pockets)
+    colors: [mid blue]
     pattern: solid
     material: cotton denim
     brand: Banana Republic
@@ -141,7 +141,7 @@ items:
     occasions: [weekend, dinner, video-calls]
     status: active
     capsule_slot: shirt-denim
-    notes: "Same hem issue as top-001. Confirm wash — if it's the same as top-001 it's a duplicate."
+    notes: "Banana Republic Factory. Works over a tee as a light layer or buttoned with dark jeans / navy or stone trousers. Too long untucked — shorten hem to ~mid-fly."
 
   - id: top-003
     name: White linen shirt
@@ -261,8 +261,8 @@ items:
   - id: ftw-003
     name: Florsheim Brisbane Flex Moc
     category: footwear
-    subcategory: loafer / moc (confirm style)
-    colors: []
+    subcategory: penny loafer
+    colors: [burgundy]
     brand: Florsheim
     size: "10.5 3E"
     seasons: [all]
@@ -270,7 +270,7 @@ items:
     occasions: [dinner, events, office]
     status: active
     capsule_slot: loafer-dark
-    notes: "Fits well. CONFIRM COLOUR — photos show black loafers (Napa) and oxblood/dark-brown loafers (evening photos); which pair is this, and do you own the other?"
+    notes: "Fits well. Burgundy — the loafers in the evening photos. Works with navy, olive, tobacco, stone, denim. (Black loafers from the Napa photo are no longer owned.)"
 
   # ---------- Accessories ----------
   - id: wch-001

@@ -29,9 +29,9 @@ Target: 180 lb by end of March 2027. Each slot is tagged:
 | Tier | Slots | Filled | Interim / fix needed | Gaps |
 |---|---|---|---|---|
 | core | 24 | 12 | 2 | 10 |
-| secondary | 20 | 3 | 2 | 15 |
+| secondary | 21 | 4 | 2 | 15 |
 | nice | 12 | 0 | 0 | 12 |
-| **total** | **56** | **15** | **4** | **37** |
+| **total** | **57** | **16** | **4** | **37** |
 
 Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if an interim stand-in exists)
 
@@ -39,7 +39,8 @@ Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if 
 - [x] `shirt-linen-light` (core) 🟡 — Long-sleeve linen shirt, white/ecru, relaxed, hem to mid-fly → top-003 *(fix: shorten hem)*
 - [ ] `shirt-oxford-ecru` (core) 🟡 — Oxford button-down, soft white/ecru, regular body, straight hem at untucked length → GAP
 - [ ] `shirt-oxford-blue` (core) 🟡 — Oxford button-down, mid/chambray blue (not icy pale blue) → GAP
-- [x] `shirt-denim` (core) 🟡 — Denim or chambray shirt, mid wash → top-001 *(fix: shorten hem)*; top-002 *(duplicate if same wash)*
+- [x] `shirt-denim` (core) 🟡 — Denim or chambray shirt, mid wash → top-002 *(fix: shorten hem)*
+- [x] `shirt-denim-dark` (secondary) 🟡 — Dark rinse denim shirt — dressier; pair with stone/olive/ecru, not dark jeans → top-001 *(fix: shorten hem)*
 - [ ] `shirt-linen-accent` (secondary) 🟡 — Long-sleeve linen shirt in sage, olive or rust → GAP
 - [ ] `shirt-check` (secondary) 🟡 — Small-scale check/tattersall in navy-olive-rust tones, cotton → GAP
 - [ ] `shirt-flannel` (nice) 🟡 — Brushed flannel check in warm palette for winter evenings and Chantilly trips → GAP
@@ -87,12 +88,12 @@ Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if 
 ## Footwear
 - [ ] `sneaker-leather-minimal` (core) 🟢 — Minimal leather sneaker, off-white or ecru, no logos, wide/roomy toe box (10–10.5 wide) → GAP
 - [x] `sneaker-athletic` (core) 🟢 — Cushioned athletic sneaker for travel/walking → ftw-001, ftw-002
-- [x] `loafer-dark` (core) 🟢 — Dark brown/oxblood leather loafer, rounded toe, wide → ftw-003 *(confirm colour)*
+- [x] `loafer-dark` (core) 🟢 — Dark brown/oxblood leather loafer, rounded toe, wide → ftw-003 (burgundy)
 - [ ] `loafer-suede` (secondary) 🟢 — Tobacco/snuff suede loafer or chukka — warm-weather smart-casual → GAP
 - [ ] `boot-chelsea` (secondary) 🟢 — Dark brown suede/leather Chelsea or chukka boot, rubber sole, wide fit → GAP
 - [ ] `shoe-hiking` (core) 🟢 — Light hiker / trail shoe in earth tones, wide toe box → GAP
 - [ ] `sandal-leather` (nice) 🟢 — Leather sandal in dark brown — Hawaii, India, summer → GAP
-- [ ] `shoe-formal-black` (nice) 🟢 — Black leather loafer or plain oxford for black-tie/evening → GAP *(or owned? see ftw-003 note)*
+- [ ] `shoe-formal-black` (nice) 🟢 — Black leather loafer or plain oxford for black-tie/evening → GAP
 
 ## Bags
 - [ ] `bag-backpack` (secondary) 🟢 — Slim, structured, logo-free backpack in navy/black/dark brown — business meetings & travel (low priority) → GAP
@@ -126,4 +127,3 @@ Tops/knits (8) × bottoms (5) × shoes (3), filtered for formality/season/colour
 - **out-001** tobacco microsuede boxy shirt jacket — right colour, wrong silhouette (boxy, ends below the hip). Return if the unsnapped test fails.
 - **btm-003** ice-wash relaxed jeans — pale wash + loose leg adds volume below the waist. Interim; let go when `jeans-dark-straight` and `chino-stone` arrive.
 - **top-004** Tommy Hilfiger dress shirt — too tight at collar and waist. Interim stand-in for `shirt-dress-light`; retire on replacement.
-- **top-002** second denim shirt — duplicate if it's the same wash as top-001; keep only if the washes differ.
