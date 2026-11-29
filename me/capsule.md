@@ -50,7 +50,7 @@ Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if 
 - [ ] `shirt-evening-dark` (secondary) 🔵 — Dark evening shirt in espresso, bottle green or burgundy (silky cotton or fine twill) → interim: top-005 *(black — off-palette)*
 - [ ] `tee-ecru` (core) 🟡 — Heavyweight (≈200 gsm) crewneck tee, ecru/cream, no logo → GAP
 - [ ] `tee-navy` (core) 🟡 — Heavyweight crewneck tee, navy → GAP
-- [x] `tee-accent` (core) 🟡 — Heavyweight tee in sage/olive → top-006 *(interim quality)*
+- [ ] `tee-accent` (core) 🟡 — Heavyweight tee in sage/olive → GAP
 - [ ] `polo-knit` (nice) 🔵 — Knit polo in navy/olive/rust, open-collar style — after weight goal → GAP
 
 ## Knitwear
@@ -100,7 +100,7 @@ Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if 
 - [ ] `bag-weekender` (nice) 🟢 — Canvas/leather weekender for ~10 weekend trips a year → GAP
 
 ## Belts
-- [ ] `belt-dark-leather` (core) 🟢 — Dark brown/oxblood smooth leather, 3–3.5 cm, minimal brushed buckle, no logo → GAP
+- [x] `belt-dark-leather` (core) 🟢 — Dark brown/oxblood smooth leather, 3–3.5 cm, minimal brushed buckle, no logo → blt-001 (burgundy)
 - [ ] `belt-casual` (secondary) 🟢 — Tan/cognac leather or brown woven belt, 3.5 cm → GAP
 
 ## Watches
@@ -126,4 +126,5 @@ Tops/knits (8) × bottoms (5) × shoes (3), filtered for formality/season/colour
 ## Not in capsule (owned, doesn't fit the plan)
 - **out-001** tobacco microsuede boxy shirt jacket — right colour, wrong silhouette (boxy, ends below the hip). Return if the unsnapped test fails.
 - **btm-003** ice-wash relaxed jeans — pale wash + loose leg adds volume below the waist. Interim; let go when `jeans-dark-straight` and `chino-stone` arrive.
+- **blt-002** black leather belt — no black shoes to pair with now; keep for a future formal black shoe.
 - **top-004** Tommy Hilfiger dress shirt — too tight at collar and waist. Interim stand-in for `shirt-dress-light`; retire on replacement.

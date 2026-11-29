@@ -1,24 +1,330 @@
 # Ranked buy list — maintained by /what-to-buy and /find-deals.
 # Schema: docs/data-model.md · Scoring: docs/prioritization.md
-#
-# Example:
-#  - id: w-001
-#    slot: outer-trench-neutral
-#    name: Stone single-breasted trench coat
-#    category: outerwear
-#    tier: core
-#    specs: "Cotton gabardine, knee length, fits over a knit"
-#    colors: [stone, khaki]
-#    outfits_unlocked: 14
-#    score: 7.6
-#    rank: 1
-#    urgency: season
-#    needed_by: 2026-03
-#    target_price: 250
-#    max_price: 400
-#    status: researching
-#    candidates: []
-#    notes: ""
+# score = tier × unlock × versatility × urgency × budget_fit × size_stability
+# target_price / max_price are BUDGET limits (from me/budget.yaml ceilings), not market prices.
+# Timing: now = size-agnostic · bridge = size-flexible, buy cheap · post-goal = after weight holds (~May–Jun 2027)
 
-last_ranked: null
-items: []
+last_ranked: 2026-11-29
+items:
+  - id: w-001
+    slot: shirt-oxford-ecru
+    name: Ecru / soft-white oxford button-down
+    category: tops
+    tier: core
+    specs: "Oxford cloth, cotton (long-staple if possible), button-down collar, regular body (room at the midsection, not clingy), straight hem cut to untucked length (ends ~mid-fly), size L. Soft white / ecru — not optic white. No logo."
+    colors: [ecru, soft white]
+    outfits_unlocked: 9
+    score: 23.4   # 3 × 3 × 2 × 1.3 (no reliable everyday shirt) × 1 × 1.0 (relaxed casual shirt = size-flexible)
+    rank: 1
+    urgency: season
+    timing: bridge
+    needed_by: 2026-12
+    target_price: 60
+    max_price: 100
+    status: researching
+    candidates: []
+    notes: "Examples: + navy sport coat + navy trousers + burgundy loafers (exec meetings); + dark jeans + leather sneakers (dinner); + linen trousers sleeves rolled (summer). The on-camera workhorse."
+
+  - id: w-002
+    slot: shirt-oxford-blue
+    name: Chambray-blue oxford button-down
+    category: tops
+    tier: core
+    specs: "Same spec as w-001 in mid/chambray blue (not icy pale blue)."
+    colors: [chambray blue]
+    outfits_unlocked: 9
+    score: 23.4
+    rank: 2
+    urgency: season
+    timing: bridge
+    needed_by: 2026-12
+    target_price: 60
+    max_price: 100
+    status: researching
+    candidates: []
+    notes: "Examples: + brown trousers + burgundy loafers; + stone chinos (w-007) + sneakers; + navy sport coat + dark jeans."
+
+  - id: w-003
+    slot: sneaker-leather-minimal
+    name: Minimal leather sneaker, off-white
+    category: footwear
+    tier: core
+    specs: "Full-grain leather upper, stitched (not only glued) sole, off-white/ecru, clean low profile, NO visible logo, rounded roomy toe box, available in wide (10–10.5 W / 2E). Leather lining."
+    colors: [off-white, ecru]
+    outfits_unlocked: 9
+    score: 21.1   # 3 × 3 × 1.5 × 1.3 × 1 × 1.2 (size-agnostic)
+    rank: 3
+    urgency: season
+    timing: now
+    needed_by: 2026-12
+    target_price: 150
+    max_price: 250
+    status: researching
+    candidates: []
+    notes: "Fills the gap between athletic On sneakers and loafers — the missing piece for relaxed-elegant. Examples: + dark jeans + oxford; + linen trousers + linen shirt; + navy trousers + quarter-zip."
+
+  - id: w-004
+    slot: jeans-dark-straight
+    name: Dark indigo athletic-straight jeans (bridge pair)
+    category: bottoms
+    tier: core
+    specs: "Clean dark rinse (minimal fading/whiskers), mid-rise that sits at the natural waist (not under the belly), athletic-straight leg with room in the thigh (≥27\"), 1–2% stretch, 30\" inseam or hemmed to a slight break — no stacking. Try 36 and 38 to find the right rise."
+    colors: [dark indigo]
+    outfits_unlocked: 11
+    score: 17.3   # 3 × 4 × 2 × 1.2 (replace interim) × 1 × 0.6 (fit-critical)
+    rank: 4
+    urgency: replacement
+    timing: bridge
+    needed_by: 2026-12
+    target_price: 60
+    max_price: 90
+    status: researching
+    candidates: []
+    notes: "Bridge pair — expect to replace after the weight goal; don't spend at the top of the range. Replaces btm-002 (interim). Examples: + mid-wash denim shirt is the ONLY denim-on-denim to allow (contrast washes); + oxfords; + quarter-zip + sneakers."
+
+  - id: w-005
+    slot: jacket-casual-shaped
+    name: Shaped casual jacket (suede or suede-look trucker / chore / field)
+    category: outerwear
+    tier: core
+    specs: "Ends at or just above the hip bone; some shape (not boxy — slightly narrower at hem than chest); natural or set-in shoulder; worn open. Tobacco, olive or navy. Real suede or a substantial cotton (canvas, twill, moleskin) that breathes."
+    colors: [tobacco, olive, navy]
+    outfits_unlocked: 10
+    score: 14.0   # 3 × 3 × 2 × 1.3 × 1 × 0.6 (fit-critical)
+    rank: 5
+    urgency: season
+    timing: post-goal
+    needed_by: 2027-06
+    target_price: 200
+    max_price: 300
+    status: idea
+    candidates: []
+    notes: "High impact but fit-critical — buy after the weight goal. Until then: decide out-001 (unsnapped test → keep or return) and use the navy sport coat for smarter evenings."
+
+  - id: w-006
+    slot: knit-quarter-zip
+    name: Merino quarter-zip, navy or espresso
+    category: knitwear
+    tier: core
+    specs: "Fine-gauge merino (or merino-cotton), regular body that skims without clinging, mock-neck quarter-zip, ribbed hem sitting at the belt. Navy or espresso. No logo."
+    colors: [navy, espresso]
+    outfits_unlocked: 5
+    score: 11.7   # 3 × 2 × 1.5 × 1.3 (winter) × 1 × 1.0
+    rank: 6
+    urgency: season
+    timing: bridge
+    needed_by: 2026-12
+    target_price: 70
+    max_price: 100
+    status: researching
+    candidates: []
+    notes: "Video-call staple (collar of the oxford showing at the zip), travel layer, SF/Chantilly. Examples: over w-001 + dark jeans; over w-002 + brown trousers."
+
+  - id: w-007
+    slot: chino-stone
+    name: Stone chinos (bridge pair)
+    category: bottoms
+    tier: core
+    specs: "Stone/khaki cotton twill with 1–2% stretch, mid-rise at the natural waist, athletic taper (room in thigh), slight break. Side-adjusters or a little waistband give are a bonus while losing weight."
+    colors: [stone, khaki]
+    outfits_unlocked: 8
+    score: 10.8   # 3 × 3 × 2 × 1.0 × 1 × 0.6
+    rank: 7
+    urgency: none
+    timing: bridge
+    needed_by: 2027-02
+    target_price: 50
+    max_price: 80
+    status: idea
+    candidates: []
+    notes: "Unlocks the dark-rinse denim shirt (top-001) properly. Examples: + top-001 + burgundy loafers; + w-002 + sneakers; + navy sport coat + w-001."
+
+  - id: w-008
+    slot: jacket-shell
+    name: Lightweight water-resistant shell / mac
+    category: outerwear
+    tier: secondary
+    specs: "Packable, water-resistant, breathable; clean minimal design (no big logos, no loud trims); hip length; sized to go over a knit. Navy, olive or stone. Works in town and on trails."
+    colors: [navy, olive, stone]
+    outfits_unlocked: 5
+    score: 10.4   # 2 × 2 × 2 × 1.3 (rainy season) × 1 × 1.0 (outerwear sized for layering)
+    rank: 8
+    urgency: season
+    timing: bridge
+    needed_by: 2027-01
+    target_price: 120
+    max_price: 200
+    status: idea
+    candidates: []
+    notes: "SF wind, winter rain, travel, hikes. Check January sales."
+
+  - id: w-009
+    slot: watch-straps
+    name: Seiko straps — dark brown leather + NATO/rubber (22 mm)
+    category: watches
+    tier: secondary
+    specs: "22 mm. (1) Dark brown smooth or suede leather, quick-release, steel buckle. (2) Olive/navy NATO or tropic-style rubber for hiking/travel."
+    colors: [dark brown, olive]
+    outfits_unlocked: 5
+    score: 9.6    # 2 × 2 × 2 × 1.0 × 1 × 1.2
+    rank: 9
+    urgency: none
+    timing: now
+    needed_by: 2026-12
+    target_price: 40
+    max_price: 70
+    status: idea
+    candidates: []
+    notes: "Cheapest upgrade in the plan: dark brown leather makes the Seiko exec-meeting appropriate; NATO stops you sweating into the tan leather on hikes. Confirm lug width is 22 mm before ordering."
+
+  - id: w-010
+    slot: shoe-hiking
+    name: Light hiker / trail shoe, earth tones
+    category: footwear
+    tier: core
+    specs: "Wide toe box (second toe longest), wide fit 10.5, grippy outsole, breathable (runs warm), earth tones (olive/brown/grey) with minimal branding."
+    colors: [olive, brown, grey]
+    outfits_unlocked: 3
+    score: 9.4    # 3 × 2 × 1 × 1.3 × 1 × 1.2
+    rank: 10
+    urgency: season
+    timing: now
+    needed_by: 2027-02
+    target_price: 120
+    max_price: 180
+    status: idea
+    candidates: []
+    notes: "Saves the On Clouds from trail wear and is safer on Sierra/Tahoe terrain."
+
+  - id: w-011
+    slot: boot-chelsea
+    name: Dark brown suede/leather Chelsea or chukka boot
+    category: footwear
+    tier: secondary
+    specs: "Dark brown suede or leather, rubber or commando sole (rain), rounded toe, wide fit 10.5, Goodyear-welted or Blake ideal."
+    colors: [dark brown]
+    outfits_unlocked: 5
+    score: 9.4    # 2 × 2 × 1.5 × 1.3 × 1 × 1.2
+    rank: 11
+    urgency: season
+    timing: now
+    needed_by: 2027-01
+    target_price: 180
+    max_price: 300
+    status: idea
+    candidates: []
+    notes: "Winter/rain smart-casual shoe; great with dark jeans and chinos. Lower priority than the sneaker."
+
+  - id: w-012
+    slot: tee-ecru
+    name: Heavyweight tees ×3 — ecru, navy, olive/sage
+    category: tops
+    tier: core
+    specs: "≈200 gsm cotton (Supima/pima ideal), regular fit with room at the midsection, hem at mid-fly, flat neck tape, no logo. Covers slots tee-ecru, tee-navy, tee-accent."
+    colors: [ecru, navy, olive]
+    outfits_unlocked: 4
+    score: 9.0    # 3 × 2 × 1.5 × 1.0 × 1 × 1.0 (each)
+    rank: 12
+    urgency: none
+    timing: bridge
+    needed_by: 2027-03
+    target_price: 25
+    max_price: 40
+    status: idea
+    candidates: []
+    notes: "Price is per tee. Base layers under the mid-wash denim shirt and the shell; weekend and travel."
+
+  - id: w-013
+    slot: knit-crew-accent
+    name: Merino crewneck in deep teal, rust or burgundy
+    category: knitwear
+    tier: secondary
+    specs: "Fine-gauge merino, regular body, accent colour from palette."
+    colors: [teal, rust, burgundy]
+    outfits_unlocked: 4
+    score: 7.8
+    rank: 13
+    urgency: season
+    timing: bridge
+    needed_by: 2027-01
+    target_price: 70
+    max_price: 100
+    status: idea
+    candidates: []
+    notes: "Colour near the face for video calls. End-of-winter sales."
+
+  - id: w-014
+    slot: jacket-insulated-light
+    name: Packable light down/synthetic jacket or vest
+    category: outerwear
+    tier: secondary
+    specs: "Matte finish (not shiny), navy or olive, sized to layer over a knit, packs into its pocket."
+    colors: [navy, olive]
+    outfits_unlocked: 4
+    score: 7.8
+    rank: 14
+    urgency: season
+    timing: bridge
+    needed_by: 2027-01
+    target_price: 120
+    max_price: 200
+    status: idea
+    candidates: []
+    notes: "Only if Chantilly winter trips / Sierra evenings need it — skip if the shell + knit is enough."
+
+  - id: w-015
+    slot: loafer-suede
+    name: Tobacco suede loafer
+    category: footwear
+    tier: secondary
+    specs: "Snuff/tobacco suede, unlined or lightly lined (runs warm), rounded toe, wide fit."
+    colors: [tobacco]
+    outfits_unlocked: 4
+    score: 7.2
+    rank: 15
+    urgency: none
+    timing: now
+    needed_by: 2027-04
+    target_price: 150
+    max_price: 250
+    status: idea
+    candidates: []
+    notes: "Spring/summer partner to the linen pieces."
+
+  - id: w-016
+    slot: trouser-navy
+    name: Navy wool/wool-blend trousers (post-goal)
+    category: bottoms
+    tier: core
+    specs: "Tropical or high-twist wool / wool blend, flat front, mid-rise, athletic taper, slight break."
+    colors: [navy]
+    outfits_unlocked: 4
+    score: 6.5    # 3 × 2 × 1.5 × 1.2 × 1 × 0.6
+    rank: 16
+    urgency: replacement
+    timing: post-goal
+    needed_by: 2027-06
+    target_price: 90
+    max_price: 100
+    status: idea
+    candidates: []
+    notes: "Replaces slim cotton btm-004. $100 cap is tight for wool — expect to buy on sale."
+
+  - id: w-017
+    slot: shirt-dress-light
+    name: Soft-white dress shirt, neck 16.5–17 (post-goal)
+    category: tops
+    tier: secondary
+    specs: "Poplin or fine twill, classic fit with room at the waist, neck sized to post-goal measurement, sleeve 33."
+    colors: [soft white]
+    outfits_unlocked: 3
+    score: 4.3
+    rank: 17
+    urgency: replacement
+    timing: post-goal
+    needed_by: 2027-06
+    target_price: 60
+    max_price: 100
+    status: idea
+    candidates: []
+    notes: "Re-measure neck before buying; replaces top-004."

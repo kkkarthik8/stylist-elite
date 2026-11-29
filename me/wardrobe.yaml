@@ -190,21 +190,6 @@ items:
     capsule_slot: shirt-evening-dark
     notes: "Confirmed owned. INTERIM: black near the face is off-palette — replace with espresso, bottle green or burgundy."
 
-  - id: top-006
-    name: Sage green T-shirt
-    category: tops
-    subcategory: t-shirt
-    colors: [sage]
-    pattern: solid
-    material: cotton
-    size: L
-    seasons: [spring, summer, fall]
-    formality: [1, 2]
-    occasions: [home, weekend]
-    status: active
-    capsule_slot: tee-accent
-    notes: "UNCONFIRMED — the green crew-neck tee from the close-up selfie (curtain background); owner unsure. Great colour on you; lightweight jersey — interim quality."
-
   - id: top-007
     name: Aqua silk kurta with gold-embroidered collar
     category: tops
@@ -275,6 +260,29 @@ items:
     status: active
     capsule_slot: loafer-dark
     notes: "Fits well. Burgundy — the loafers in the evening photos. Works with navy, olive, tobacco, stone, denim. (Black loafers from the Napa photo are no longer owned.)"
+
+  # ---------- Belts ----------
+  - id: blt-001
+    name: Burgundy leather belt
+    category: belts
+    subcategory: leather belt
+    colors: [burgundy]
+    seasons: [all]
+    formality: [2, 3, 4]
+    status: active
+    capsule_slot: belt-dark-leather
+    notes: "Matches the burgundy loafers (ftw-003). Confirm width and buckle (logo-free?)."
+
+  - id: blt-002
+    name: Black leather belt
+    category: belts
+    subcategory: leather belt
+    colors: [black]
+    seasons: [all]
+    formality: [3, 4, 5]
+    status: active
+    capsule_slot: null
+    notes: "No black dress shoes currently — keep for a future formal black shoe; otherwise little use."
 
   # ---------- Accessories ----------
   - id: wch-001
