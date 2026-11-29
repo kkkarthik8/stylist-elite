@@ -1,29 +1,331 @@
 # Wardrobe inventory — see docs/data-model.md for the full schema.
-# Add items with /add-item (text or photo). One entry per item.
-#
-# Example (delete or keep as reference):
-#  - id: knt-001
-#    name: Navy merino crewneck
-#    category: knitwear
-#    subcategory: crewneck sweater
-#    colors: [navy]
-#    pattern: solid
-#    material: 100% extra-fine merino
-#    brand: ExampleBrand
-#    size: M
-#    fit: regular
-#    seasons: [fall, winter, spring]
-#    formality: [2, 3, 4]
-#    occasions: [office, casual, date]
-#    quality: 4
-#    condition: good
-#    status: active
-#    capsule_slot: knit-crewneck-dark
-#    acquired: 2025-10
-#    price: 120
-#    wears: 0
-#    last_worn: null
-#    photo: me/photos/knt-001.jpg
-#    notes: ""
+# Seeded 2026-11-29 from setup answers and photos. Items marked "confirm" need details from the owner.
 
-items: []
+items:
+  # ---------- Tailoring ----------
+  - id: tlr-001
+    name: Navy houndstooth sport coat
+    category: tailoring
+    subcategory: sport coat
+    colors: [navy]
+    pattern: texture
+    brand: Michael Kors
+    size: 42S
+    fit: classic
+    seasons: [fall, winter, spring]
+    formality: [3, 4]
+    occasions: [exec-meetings, conferences, dinner, events]
+    quality: 2
+    condition: good
+    status: active
+    capsule_slot: blazer-navy-unstructured
+    notes: "Fits shoulders. Likely fused construction (quality estimated). Check buttoning over midsection. Worn open is the better look."
+
+  # ---------- Outerwear ----------
+  - id: out-001
+    name: Tobacco microsuede boxy shirt jacket
+    category: outerwear
+    subcategory: shirt jacket
+    colors: [tobacco]
+    pattern: solid
+    material: microsuede (likely polyester)
+    brand: Civil Society (Nordstrom Rack)
+    fit: oversized
+    seasons: [fall, winter, spring]
+    formality: [2, 3]
+    occasions: [dinner, casual]
+    quality: 2
+    condition: new
+    status: active
+    capsule_slot: null
+    acquired: 2026-11
+    notes: "UNDER REVIEW — likely return. Colour is right; boxy cut ending below the hip reads bulky and shortens. Test once unsnapped over navy trousers; if still bulky, return."
+
+  # ---------- Bottoms ----------
+  - id: btm-001
+    name: Off-white linen trousers
+    category: bottoms
+    subcategory: linen trousers
+    colors: [ecru]
+    pattern: solid
+    material: linen
+    fit: relaxed
+    seasons: [spring, summer]
+    formality: [2, 3]
+    occasions: [weekend, dinner, travel, vacation]
+    status: active
+    capsule_slot: trouser-linen-ecru
+    notes: "Napa photo: slight stacking at the hem — hem to a slight break for loafers. Confirm waist fit."
+
+  - id: btm-002
+    name: Dark indigo straight jeans
+    category: bottoms
+    subcategory: jeans
+    colors: [indigo]
+    pattern: solid
+    size: "36"
+    fit: regular
+    seasons: [all]
+    formality: [2, 3]
+    occasions: [weekend, dinner, travel]
+    status: active
+    capsule_slot: jeans-dark-straight
+    notes: "INTERIM. Waist doesn't feel right (sits low under the belly), hem stacks and flares slightly, some whisker fading. Replace with mid-rise athletic-straight, clean dark wash."
+
+  - id: btm-003
+    name: Ice-wash relaxed jeans
+    category: bottoms
+    subcategory: jeans
+    colors: [light blue]
+    pattern: solid
+    fit: relaxed
+    seasons: [spring, summer]
+    formality: [2]
+    occasions: [weekend]
+    status: active
+    capsule_slot: null
+    notes: "Not in capsule: very pale wash + loose leg adds volume to the lower half. Keep as interim; let go once replacements arrive."
+
+  - id: btm-004
+    name: Navy trousers
+    category: bottoms
+    subcategory: trousers
+    colors: [navy]
+    pattern: solid
+    seasons: [all]
+    formality: [3, 4]
+    occasions: [exec-meetings, conferences, events]
+    status: active
+    capsule_slot: trouser-navy
+    notes: "Confirm fabric, fit and rise. Event photo: slight break, works with the sport coat."
+
+  - id: btm-005
+    name: Dark brown trousers
+    category: bottoms
+    subcategory: trousers
+    colors: [espresso]
+    pattern: solid
+    seasons: [fall, winter, spring]
+    formality: [3, 4]
+    occasions: [office, dinner]
+    status: active
+    capsule_slot: trouser-brown
+    notes: "Confirm fabric, fit and rise."
+
+  # ---------- Tops ----------
+  - id: top-001
+    name: Denim shirt (1)
+    category: tops
+    subcategory: denim shirt
+    colors: [denim blue]
+    pattern: solid
+    material: cotton denim
+    brand: Banana Republic
+    seasons: [fall, winter, spring]
+    formality: [2, 3]
+    occasions: [weekend, dinner, video-calls]
+    status: active
+    capsule_slot: shirt-denim
+    notes: "Too long to wear untucked — have the hem shortened to ~mid-fly (cheap, easy alteration). Confirm wash."
+
+  - id: top-002
+    name: Denim shirt (2)
+    category: tops
+    subcategory: denim shirt
+    colors: [denim blue]
+    pattern: solid
+    material: cotton denim
+    brand: Banana Republic
+    seasons: [fall, winter, spring]
+    formality: [2, 3]
+    occasions: [weekend, dinner, video-calls]
+    status: active
+    capsule_slot: shirt-denim
+    notes: "Same hem issue as top-001. Confirm wash — if it's the same as top-001 it's a duplicate."
+
+  - id: top-003
+    name: White linen shirt
+    category: tops
+    subcategory: casual shirt
+    colors: [white]
+    pattern: solid
+    material: linen
+    fit: relaxed
+    seasons: [spring, summer]
+    formality: [2, 3]
+    occasions: [weekend, dinner, vacation]
+    status: active
+    capsule_slot: shirt-linen-light
+    notes: "Seen in photos (confirm). Untucked hem falls below the seat — too long; shorten or wear half-tucked with linen trousers."
+
+  - id: top-004
+    name: Dress shirt (Tommy Hilfiger)
+    category: tops
+    subcategory: dress shirt
+    colors: []
+    brand: Tommy Hilfiger
+    size: "16 / 32-33"
+    fit: regular
+    seasons: [all]
+    formality: [3, 4]
+    occasions: [exec-meetings]
+    status: active
+    capsule_slot: null
+    notes: "Collar and waist too tight (measured neck 16.5\"). Interim only; retire once a 16.5–17 replacement is bought. Confirm colour."
+
+  - id: top-005
+    name: Black dress shirt
+    category: tops
+    subcategory: dress shirt
+    colors: [black]
+    pattern: solid
+    seasons: [all]
+    formality: [3, 4]
+    occasions: [events, evening]
+    status: active
+    capsule_slot: shirt-evening-dark
+    notes: "Seen in event photo (confirm). INTERIM: black near the face is off-palette — replace with espresso, bottle green or burgundy."
+
+  - id: top-006
+    name: Sage green T-shirt
+    category: tops
+    subcategory: t-shirt
+    colors: [sage]
+    pattern: solid
+    material: cotton
+    size: L
+    seasons: [spring, summer, fall]
+    formality: [1, 2]
+    occasions: [home, weekend]
+    status: active
+    capsule_slot: tee-accent
+    notes: "Seen in photo (confirm). Great colour on you; lightweight jersey — interim quality."
+
+  - id: top-007
+    name: Aqua silk kurta with gold-embroidered collar
+    category: tops
+    subcategory: kurta
+    colors: [aqua, gold]
+    pattern: solid
+    material: silk / silk blend
+    seasons: [all]
+    formality: [4]
+    occasions: [festivals, family-events]
+    status: active
+    capsule_slot: kurta-festive
+    notes: "Seen in photo (confirm). Works; deeper jewel tones (teal, emerald, maroon) would suit even better next time."
+
+  # ---------- Knitwear ----------
+  - id: knt-001
+    name: Dark olive crewneck
+    category: knitwear
+    subcategory: crewneck (knit or heavy tee — confirm)
+    colors: [olive]
+    pattern: solid
+    seasons: [fall, winter, spring]
+    formality: [2, 3]
+    occasions: [dinner, weekend, video-calls]
+    status: active
+    capsule_slot: knit-crew-dark
+    notes: "Seen in photo (confirm). INTERIM per owner — right colour; check fabric/fit."
+
+  # ---------- Footwear ----------
+  - id: ftw-001
+    name: On Cloud 6 — black
+    category: footwear
+    subcategory: athletic sneaker
+    colors: [black]
+    brand: On
+    size: "10.5"
+    seasons: [all]
+    formality: [1, 2]
+    occasions: [travel, walking, gym]
+    status: active
+    capsule_slot: sneaker-athletic
+    notes: "Fits well."
+
+  - id: ftw-002
+    name: On Cloud 6 — white
+    category: footwear
+    subcategory: athletic sneaker
+    colors: [white]
+    brand: On
+    size: "10.5"
+    seasons: [all]
+    formality: [1, 2]
+    occasions: [travel, walking, weekend]
+    status: active
+    capsule_slot: sneaker-athletic
+    notes: "Fits well. Athletic, not a substitute for a clean leather sneaker in smart-casual outfits."
+
+  - id: ftw-003
+    name: Florsheim Brisbane Flex Moc
+    category: footwear
+    subcategory: loafer / moc (confirm style)
+    colors: []
+    brand: Florsheim
+    size: "10.5 3E"
+    seasons: [all]
+    formality: [2, 3, 4]
+    occasions: [dinner, events, office]
+    status: active
+    capsule_slot: loafer-dark
+    notes: "Fits well. CONFIRM COLOUR — photos show black loafers (Napa) and oxblood/dark-brown loafers (evening photos); which pair is this, and do you own the other?"
+
+  # ---------- Accessories ----------
+  - id: wch-001
+    name: Seiko SKX007K diver
+    category: watches
+    subcategory: dive watch
+    colors: [steel, black]
+    material: stainless steel; tan leather strap
+    brand: Seiko
+    seasons: [all]
+    formality: [1, 2, 3, 4]
+    status: active
+    capsule_slot: watch-everyday
+    notes: "Excellent everyday watch. Expand with straps (dark brown leather, NATO/rubber) rather than a second watch."
+
+  - id: jwl-001
+    name: Thin gold chain
+    category: jewelry
+    subcategory: necklace
+    colors: [gold]
+    seasons: [all]
+    formality: [1, 2, 3, 4, 5]
+    status: active
+    capsule_slot: jewelry-chain
+    notes: "Worn daily."
+
+  - id: eye-001
+    name: Prescription glasses — black rectangular acetate
+    category: eyewear
+    subcategory: optical
+    colors: [black]
+    seasons: [all]
+    formality: [1, 2, 3, 4, 5]
+    status: active
+    capsule_slot: eyewear-optical
+    notes: "Shape suits round-oval face. Next pair: same shape in tortoise/havana/dark brown."
+
+  - id: eye-002
+    name: Prescription sunglasses — brown gradient
+    category: eyewear
+    subcategory: sunglasses
+    colors: [brown]
+    seasons: [all]
+    formality: [1, 2, 3]
+    status: active
+    capsule_slot: eyewear-sun
+    notes: "Squared aviator-style; warm lenses suit your colouring."
+
+  - id: hat-001
+    name: Dark grey cap
+    category: headwear
+    subcategory: cap
+    colors: [charcoal]
+    seasons: [all]
+    formality: [1]
+    occasions: [hiking]
+    status: active
+    capsule_slot: cap-outdoor
