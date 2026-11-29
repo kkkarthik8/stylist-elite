@@ -21,8 +21,33 @@ items:
     needed_by: 2026-12
     target_price: 60
     max_price: 100
-    status: researching
-    candidates: []
+    status: ready
+    candidates:
+      - store: Uniqlo
+        product: "Oxford Shirt (unisex, E450259) — 01 Off White"
+        url: https://www.uniqlo.com/us/en/products/E450259-000/00
+        price: null
+        full_price: null
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Only true ecru found that meets spec. Price UNVERIFIED (search suggests ~$30–40). 100% cotton. Unisex sizing + 'waist shaping' — check size chart for midsection room. 30-day returns, buyer pays return shipping."
+      - store: J.Crew
+        product: "Broken-in organic cotton oxford (BE996)"
+        url: https://www.jcrew.com/p/BE996
+        price: null
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "No ecru colourway (11 colours checked) — 'White' is optic. Not suitable for this slot."
+      - store: Banana Republic Factory
+        product: "Standard-Fit Oxford (white)"
+        price: 32
+        full_price: 80
+        currency: USD
+        condition: outlet
+        checked: 2026-11-29
+        notes: "Extra 25% at checkout (~$24). White only (not ecru), pinpoint weave, outlet line — fallback only."
     notes: "Examples: + navy sport coat + navy trousers + burgundy loafers (exec meetings); + dark jeans + leather sneakers (dinner); + linen trousers sleeves rolled (summer). The on-camera workhorse."
 
   - id: w-002
@@ -40,8 +65,32 @@ items:
     needed_by: 2026-12
     target_price: 60
     max_price: 100
-    status: researching
-    candidates: []
+    status: ready
+    candidates:
+      - store: J.Crew
+        product: "Broken-in organic cotton oxford (BE996), Classic fit — Classic Blue Oxford"
+        url: https://www.jcrew.com/p/BE996
+        price: 58.80
+        full_price: 98
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Price verified on page. Code CYBER = extra 10% → ~$52.92 (calculated; confirm at checkout); event through 12/1. Choose Classic or Relaxed — the Untucked version is Slim only (wrong). Some reviews: thinner than older versions. Check 'Classic Blue' isn't too pale. Hem will need shortening for untucked wear."
+      - store: Uniqlo
+        product: "Oxford Shirt (unisex, E450259) — 64 Blue"
+        url: https://www.uniqlo.com/us/en/products/E450259-000/00
+        price: null
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Price UNVERIFIED (~$30–40). Same caveats as the ecru."
+      - store: L.L.Bean
+        product: "Wrinkle-Free Classic Oxford, Traditional Fit — French Blue"
+        price: 64.95
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Verified (international site); 15% sitewide through 12/1 → ~$55. Wrinkle-free treatment = stiffer hand; full-length tails."
     notes: "Examples: + brown trousers + burgundy loafers; + stone chinos (w-007) + sneakers; + navy sport coat + dark jeans."
 
   - id: w-003
@@ -78,8 +127,33 @@ items:
     needed_by: 2026-12
     target_price: 60
     max_price: 90
-    status: researching
-    candidates: []
+    status: ready
+    candidates:
+      - store: Levi's
+        product: "541 Athletic Taper — Mid Knight or Cleaner (dark, stretch)"
+        url: https://www.levi.com/US/en_US/clothing/men/jeans/taper/541-athletic-taper-mens-jeans/p/181810423
+        price: 49.98
+        full_price: 89.50
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Price UNVERIFIED (snippet; site blocked). Best cut match: roomy seat/thigh, taper, mid-rise. Fabric varies by wash — pick ~1% elastane. Some sale washes are FINAL SALE — avoid those. Skip Sta-Dark."
+      - store: J.Crew Factory
+        product: "Athletic flex jean in dark wash (AB565)"
+        url: https://factory.jcrew.com/p/mens-clothing/jeans/athletic/athletic-flex-jean-in-dark-wash/AB565
+        price: null
+        currency: USD
+        condition: outlet
+        checked: 2026-11-29
+        notes: "Likely ~$69 at 50% off (UNVERIFIED). Cotton/Lycra; reviews say true to size, a bit long. 30-day returns."
+      - store: Gap / Gap Factory
+        product: "Athletic Taper GapFlex — dark"
+        price: 34.99
+        full_price: 69.95
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Verified but OUT OF STOCK; gap.com tops out at 36W. Watch for restock only."
     notes: "Bridge pair — expect to replace after the weight goal; don't spend at the top of the range. Replaces btm-002 (interim). Examples: + mid-wash denim shirt is the ONLY denim-on-denim to allow (contrast washes); + oxfords; + quarter-zip + sneakers."
 
   - id: w-005
@@ -116,8 +190,34 @@ items:
     needed_by: 2026-12
     target_price: 70
     max_price: 100
-    status: researching
-    candidates: []
+    status: ready
+    candidates:
+      - store: Uniqlo
+        product: "Merino Quarter-Zip Sweater (E466884) — Navy / Dark Brown"
+        url: https://www.uniqlo.com/us/en/products/E466884-000/00
+        price: null
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "100% extra-fine merino (19.5 µm), machine washable, XS–3XL. Price UNVERIFIED (~$50 typical). 30-day returns, buyer pays return shipping."
+      - store: Charles Tyrwhitt
+        product: "Pure Merino Quarter Zip — Navy"
+        url: https://www.charlestyrwhitt.com/us/pure-merino-quarter-zip-sweater---navy/KNJ0321NAV.html
+        price: 104.30
+        full_price: 149
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Verified. $4 over max. 100% merino, L in stock, 6-month returns."
+      - store: Lands' End
+        product: "Washable Merino Quarter Zip"
+        url: https://www.landsend.com/products/mens-long-sleeve-washable-merino-wool-quarter-zip-sweater/id_386774
+        price: 64.97
+        full_price: 129.95
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "UNVERIFIED. Textured stitch (not fine-gauge face); colours unconfirmed."
     notes: "Video-call staple (collar of the oxford showing at the zip), travel layer, SF/Chantilly. Examples: over w-001 + dark jeans; over w-002 + brown trousers."
 
   - id: w-007
@@ -173,8 +273,35 @@ items:
     needed_by: 2026-12
     target_price: 40
     max_price: 70
-    status: idea
-    candidates: []
+    status: ready
+    candidates:
+      - store: Barton
+        product: "Weathered Brown Leather Quick Release — 22 mm"
+        url: https://www.bartonwatchbands.com/products/weathered-brown-leather
+        price: 28.49
+        full_price: 37.99
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Verified. Top-grain leather, 316L steel buckle option, quick-release."
+      - store: Barton
+        product: "Navy Blue Jetson NATO — 22 mm"
+        url: https://bartonwatchbands.com/products/navy-blue-jetson-nato-strap
+        price: 21.74
+        full_price: 28.99
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Verified. Seatbelt nylon, steel hardware. Pair total $50.23 (> $40 target, < $70 max)."
+      - store: Barton
+        product: "Army Green Tropical Style — 22 mm"
+        url: https://www.bartonwatchbands.com/products/army-green-tropical-style
+        price: 25.49
+        full_price: 33.99
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Verified. TPU — stiffer/cheaper feel than FKM rubber; NATO preferred."
     notes: "Cheapest upgrade in the plan: dark brown leather makes the Seiko exec-meeting appropriate; NATO stops you sweating into the tan leather on hikes. Confirm lug width is 22 mm before ordering."
 
   - id: w-010
@@ -211,8 +338,33 @@ items:
     needed_by: 2026-12
     target_price: 180
     max_price: 300
-    status: researching
-    candidates: []
+    status: ready
+    candidates:
+      - store: Thursday Boot Co.
+        product: "Duke Chelsea — Chocolate WeatherSafe Suede"
+        url: https://thursdayboots.com/products/mens-duke-chelsea-boot-chocolate-suede
+        price: 199
+        full_price: 199
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Price from search snippet (UNVERIFIED on page); brand doesn't discount. Treated suede, studded rubber sole, Goodyear welt, round toe, no logo. EE width reported by third-party reviews — CONFIRM 10.5 Wide is selectable. Free 30-day returns (holiday purchases returnable to 2027-01-31)."
+      - store: Thursday Boot Co.
+        product: "Cavalier Chelsea — Dark Brown WeatherSafe Suede"
+        url: https://thursdayboots.com/products/mens-cavalier-chelsea-boot-dark-brown-suede
+        price: 199
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Sleeker/dressier, but leather outsole with studs = less grip in rain. Wide (EE/EEE) per snippets, unconfirmed."
+      - store: Zappos
+        product: "Florsheim Anthem Plain Toe Gore Boot — Mocha Suede"
+        url: https://www.zappos.com/product/10011557
+        price: 145
+        currency: USD
+        condition: new
+        checked: 2026-11-29
+        notes: "Seen on Zappos results page. Offered in W (3E) — Florsheim 3E already fits you. Rubber sole, round toe. Likely glued; suede not treated (spray before wear). Free 60-day returns; try code TAKE20."
     notes: "PINNED BY USER 2026-11-29 to buy now instead of the leather sneaker. Sound for the season: elongates the leg (no laces, slim line under a slight break), lifts dark jeans/chinos/navy trousers, works with the sport coat, good for SF/Chantilly trips. Nov–Mar + travel only (runs warm)."
 
   - id: w-012

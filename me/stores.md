@@ -6,6 +6,11 @@
 ## Vetted stores
 | Store | Type | Price tier | Best for | Returns | Notes |
 |---|---|---|---|---|---|
+| Uniqlo | Brand | $ | Merino knits, oxford shirts (unisex), basics | 30 days; buyer pays return shipping | Product pages often hide prices from bots — verify in browser |
+| Levi's | Brand | $–$$ | 541 Athletic Taper jeans | Check — some sale washes are FINAL SALE | |
+| Thursday Boot Co. | DTC | $$ | Goodyear-welted boots, WeatherSafe suede, some EE widths | Free 30 days (holiday buys to Jan 31) | Never discounts |
+| Zappos | Retailer | $–$$$ | Wide-width shoes (filter by width) | Free 60-day returns | |
+| Barton | DTC | $ | Quick-release watch straps | | Frequent ~25% sales |
 | J.Crew | Brand (DTC + J.Crew Factory outlet) | $$ | Shirts, chinos, knitwear — best quality/fit so far | Check current policy | Frequent sitewide promos; compare mainline vs Factory specs |
 
 ## Brand sizing notes
@@ -19,7 +24,9 @@
 ## Sale calendar (my region)
 | When | Event | Good for |
 |---|---|---|
-| — | | |
+| Late Nov – Dec 1 | Black Friday / Cyber Monday (2026: J.Crew 40% + extra 10% code CYBER; J.Crew Factory 50–60%; L.L.Bean 15%) | Staples, shirts, knits |
+| Late Dec – Jan | End-of-season winter sales | Outerwear, knits, boots |
+| Late Jun – Jul | End-of-season summer sales | Linen, camp shirts, shorts, sandals |
 
 ## Alerts & saved searches
 <!-- e.g. Resale saved search: "trench coat stone size M", created 2026-11-27 -->
