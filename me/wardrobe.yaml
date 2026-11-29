@@ -21,6 +21,26 @@ items:
     capsule_slot: blazer-navy-unstructured
     notes: "Fits shoulders. Likely fused construction (quality estimated). Check buttoning over midsection. Worn open is the better look."
 
+  - id: tlr-002
+    name: Blue twill stretch sport coat
+    category: tailoring
+    subcategory: sport coat
+    colors: [blue]
+    pattern: texture
+    material: stretch twill
+    brand: Michael Kors
+    size: 42S (assumed — confirm)
+    fit: classic
+    seasons: [fall, winter, spring]
+    formality: [3, 4]
+    occasions: [exec-meetings, conferences, dinner, events]
+    quality: 2
+    condition: good
+    status: active
+    capsule_slot: null
+    acquired: 2025
+    notes: "Macy's, ~1 year old. Slot pending: confirm the exact shade — if it's close to navy it duplicates tlr-001; if it's a clearly lighter/mid blue it becomes the second, more casual blazer. Likely fused construction (quality estimated)."
+
   # ---------- Outerwear ----------
   - id: out-001
     name: Tobacco microsuede boxy shirt jacket
