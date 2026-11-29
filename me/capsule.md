@@ -28,10 +28,10 @@ Target: 180 lb by end of March 2027. Each slot is tagged:
 ## Summary
 | Tier | Slots | Filled | Interim / fix needed | Gaps |
 |---|---|---|---|---|
-| core | 24 | 12 | 2 | 10 |
-| secondary | 21 | 4 | 2 | 15 |
+| core | 24 | 11 | 3 | 10 |
+| secondary | 21 | 3 | 3 | 15 |
 | nice | 12 | 0 | 0 | 12 |
-| **total** | **57** | **16** | **4** | **37** |
+| **total** | **57** | **14** | **6** | **37** |
 
 Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if an interim stand-in exists)
 
@@ -62,8 +62,8 @@ Legend: `- [x]` filled (→ item ids) · `- [ ]` gap or interim (→ item id if 
 - [ ] `jeans-dark-straight` (core) 🟡 — Dark indigo, clean wash (minimal fading), mid-rise, athletic-straight, stretch, no stacking (≈29–30" inseam) → interim: btm-002
 - [ ] `chino-stone` (core) 🟡 — Stone/khaki chinos, mid-rise, stretch, athletic taper → GAP
 - [ ] `chino-olive` (secondary) 🟡 — Olive chinos, same cut → GAP
-- [x] `trouser-navy` (core) 🔵 — Navy trousers, flat front, mid-rise, slight break → btm-004 *(confirm fit)*
-- [x] `trouser-brown` (secondary) 🔵 — Espresso/dark brown trousers → btm-005 *(confirm fit)*
+- [ ] `trouser-navy` (core) 🔵 — Navy trousers (wool/wool-blend for exec meetings), flat front, mid-rise, athletic taper, slight break → interim: btm-004 *(slim cotton)*
+- [ ] `trouser-brown` (secondary) 🔵 — Espresso/dark brown trousers, mid-rise, athletic taper → interim: btm-005 *(slim cotton)*
 - [x] `trouser-linen-ecru` (core) 🟡 — Ecru/off-white linen trousers, relaxed → btm-001 *(fix: hem to slight break)*
 - [ ] `shorts-chino` (secondary) 🟡 — 7" chino shorts, stone or navy — Brentwood summers, vacations → GAP
 - [ ] `pants-hiking` (secondary) 🟡 — Technical hiking pants, olive/khaki, stretch, clean look → GAP

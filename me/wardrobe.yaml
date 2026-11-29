@@ -92,12 +92,14 @@ items:
     subcategory: trousers
     colors: [navy]
     pattern: solid
+    material: cotton (likely)
+    fit: slim
     seasons: [all]
     formality: [3, 4]
     occasions: [exec-meetings, conferences, events]
     status: active
     capsule_slot: trouser-navy
-    notes: "Confirm fabric, fit and rise. Event photo: slight break, works with the sport coat."
+    notes: "INTERIM. Slim cut is wrong for full thighs long-term (pulls, emphasises the seat/thigh). Event photo: acceptable slight break with the sport coat. Replace post-goal with mid-rise, athletic-taper wool/wool-blend trousers."
 
   - id: btm-005
     name: Dark brown trousers
@@ -105,12 +107,14 @@ items:
     subcategory: trousers
     colors: [espresso]
     pattern: solid
+    material: cotton (likely)
+    fit: slim
     seasons: [fall, winter, spring]
     formality: [3, 4]
     occasions: [office, dinner]
     status: active
     capsule_slot: trouser-brown
-    notes: "Confirm fabric, fit and rise."
+    notes: "INTERIM. Slim cut — same issue as btm-004. Replace post-goal with an athletic-taper cut."
 
   # ---------- Tops ----------
   - id: top-001
@@ -156,7 +160,7 @@ items:
     occasions: [weekend, dinner, vacation]
     status: active
     capsule_slot: shirt-linen-light
-    notes: "Seen in photos (confirm). Untucked hem falls below the seat — too long; shorten or wear half-tucked with linen trousers."
+    notes: "Confirmed owned. Untucked hem falls below the seat — too long; shorten or wear half-tucked with linen trousers."
 
   - id: top-004
     name: Dress shirt (Tommy Hilfiger)
@@ -184,7 +188,7 @@ items:
     occasions: [events, evening]
     status: active
     capsule_slot: shirt-evening-dark
-    notes: "Seen in event photo (confirm). INTERIM: black near the face is off-palette — replace with espresso, bottle green or burgundy."
+    notes: "Confirmed owned. INTERIM: black near the face is off-palette — replace with espresso, bottle green or burgundy."
 
   - id: top-006
     name: Sage green T-shirt
@@ -199,7 +203,7 @@ items:
     occasions: [home, weekend]
     status: active
     capsule_slot: tee-accent
-    notes: "Seen in photo (confirm). Great colour on you; lightweight jersey — interim quality."
+    notes: "UNCONFIRMED — the green crew-neck tee from the close-up selfie (curtain background); owner unsure. Great colour on you; lightweight jersey — interim quality."
 
   - id: top-007
     name: Aqua silk kurta with gold-embroidered collar
@@ -219,7 +223,7 @@ items:
   - id: knt-001
     name: Dark olive crewneck
     category: knitwear
-    subcategory: crewneck (knit or heavy tee — confirm)
+    subcategory: crewneck sweater
     colors: [olive]
     pattern: solid
     seasons: [fall, winter, spring]
@@ -227,7 +231,7 @@ items:
     occasions: [dinner, weekend, video-calls]
     status: active
     capsule_slot: knit-crew-dark
-    notes: "Seen in photo (confirm). INTERIM per owner — right colour; check fabric/fit."
+    notes: "Confirmed owned. INTERIM per owner — right colour; quality/fit not long-term."
 
   # ---------- Footwear ----------
   - id: ftw-001
